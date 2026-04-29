@@ -1,13 +1,17 @@
 
-$ npx ts-node server.ts
+npm run dev
 
 should see:
 Server running on http://localhost:3000
 
+////
+POST http://localhost:3000/api/openai/chat
+request body:
+{
+  "prompt": "china currency is what"
+}
 
-https://platform.openai.com/api-keys
-
-init
-http://localhost:3000/api
-
-
+response body:
+{
+  "reply": "Renminbi (yuan), currency code CNY."
+}
