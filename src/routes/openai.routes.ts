@@ -1,10 +1,9 @@
 import { Router } from "express";
-import { OpenAIController } from "../controllers/openai.controller";
+import * as openAIController from "../controllers/openai.controller";
 
 const router = Router();
-const controller = new OpenAIController();
 
 // POST http://localhost:3000/api/openai/chat
-router.post("/chat", controller.chat.bind(controller));
+router.post("/chat", openAIController.chat);
 
 export default router;
